@@ -8,15 +8,12 @@
   .muted { fill: #656d76; }
   .m { font-weight: 600; }
   .k { fill: #cf222e; } .s { fill: #0a3069; } .f { fill: #6639ba; } .n { fill: #0550ae; }
-  .step { animation: appear .45s ease-out both; }
-  @keyframes appear { from { opacity: 0; } to { opacity: 1; } }
-  @media (prefers-reduced-motion: reduce) { .step { animation: none; } }
 </style>
-  <g class="step" style="animation-delay:0.15s">
+  <g>
   <text class="note muted" x="140" y="28" text-anchor="end">you</text>
   <text class="said" x="174" y="28">you decide.</text>
   </g>
-  <g class="step" style="animation-delay:0.80s">
+  <g>
   <rect x="158.5" y="40.5" width="701" height="123" rx="6" fill="#f6f8fa" stroke="#8250df" stroke-dasharray="5 4"/>
   <text class="note" x="140" y="66" text-anchor="end" fill="#8250df" font-weight="600">conversation</text>
   <text class="caption muted" x="140" y="84" text-anchor="end">never ran, in no file</text>
@@ -26,11 +23,11 @@
   <text class="code" xml:space="preserve" x="174" y="126"><tspan class="t">next_up  = payouts_out</tspan></text>
   <text class="code" xml:space="preserve" x="174" y="146"><tspan class="k">yield</tspan><tspan class="t"> to(you)</tspan></text>
   </g>
-  <g class="step" style="animation-delay:1.45s">
+  <g>
   <text class="note muted" x="140" y="196" text-anchor="end">you</text>
   <text class="said" x="174" y="196">real: the Money class and its tests.</text>
   </g>
-  <g class="step" style="animation-delay:2.10s">
+  <g>
   <rect x="158.5" y="208.5" width="701" height="163" rx="6" fill="#f6f8fa" stroke="#1a7f37"/>
   <text class="note" x="140" y="234" text-anchor="end" fill="#1a7f37" font-weight="600">on disk</text>
   <text class="caption muted" x="140" y="252" text-anchor="end">an excerpt of the file</text>
@@ -41,7 +38,7 @@
   <text class="code" xml:space="preserve" x="174" y="334"><tspan class="t">    amount: </tspan><tspan class="n">int</tspan></text>
   <text class="code" xml:space="preserve" x="174" y="354"><tspan class="t">    currency: </tspan><tspan class="n">str</tspan></text>
   </g>
-  <g class="step" style="animation-delay:2.75s">
+  <g>
   <rect x="158.5" y="382.5" width="701" height="83" rx="6" fill="#f6f8fa" stroke="#9a6700"/>
   <text class="note" x="140" y="408" text-anchor="end" fill="#9a6700" font-weight="600">really ran</text>
   <text class="caption muted" x="140" y="426" text-anchor="end">output, word for word</text>
