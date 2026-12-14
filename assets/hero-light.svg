@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="478" viewBox="0 0 860 478" role="img" aria-labelledby="t">
+<title id="t">A code-talk session. A block marked ~talk logs a decision. After the user says "real", a block marked ~real shows a file on disk and a block marked ~ran quotes the test run.</title>
+<style>
+  .code { font: 13px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; fill: #1f2328; white-space: pre; }
+  .note { font: 13px -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
+  .caption { font: 11.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
+  .said { font: 500 14px -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #1f2328; }
+  .muted { fill: #656d76; }
+  .m { font-weight: 600; }
+  .k { fill: #cf222e; } .s { fill: #0a3069; } .f { fill: #6639ba; } .n { fill: #0550ae; }
+  .step { animation: appear .45s ease-out both; }
+  @keyframes appear { from { opacity: 0; } to { opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) { .step { animation: none; } }
+</style>
+  <g class="step" style="animation-delay:0.15s">
+  <text class="note muted" x="140" y="28" text-anchor="end">you</text>
+  <text class="said" x="174" y="28">you decide.</text>
+  </g>
+  <g class="step" style="animation-delay:0.80s">
+  <rect x="158.5" y="40.5" width="701" height="123" rx="6" fill="#f6f8fa" stroke="#8250df" stroke-dasharray="5 4"/>
+  <text class="note" x="140" y="66" text-anchor="end" fill="#8250df" font-weight="600">conversation</text>
+  <text class="caption muted" x="140" y="84" text-anchor="end">never ran, in no file</text>
+  <text class="code" xml:space="preserve" x="174" y="66"><tspan class="m" fill="#8250df"># ~talk</tspan></text>
+  <text class="code" xml:space="preserve" x="174" y="86"><tspan class="t">decided  = {</tspan><tspan class="s">"payout_timing"</tspan><tspan class="t">: </tspan><tspan class="s">"T+2_rolling"</tspan><tspan class="t">}</tspan></text>
+  <text class="code" xml:space="preserve" x="174" y="106"><tspan class="t">rejected = {</tspan><tspan class="s">"on_capture"</tspan><tspan class="t">: </tspan><tspan class="s">"we'd pay sellers before the PSP pays us"</tspan><tspan class="t">}</tspan></text>
+  <text class="code" xml:space="preserve" x="174" y="126"><tspan class="t">next_up  = payouts_out</tspan></text>
+  <text class="code" xml:space="preserve" x="174" y="146"><tspan class="k">yield</tspan><tspan class="t"> to(you)</tspan></text>
+  </g>
+  <g class="step" style="animation-delay:1.45s">
+  <text class="note muted" x="140" y="196" text-anchor="end">you</text>
+  <text class="said" x="174" y="196">real: the Money class and its tests.</text>
+  </g>
+  <g class="step" style="animation-delay:2.10s">
+  <rect x="158.5" y="208.5" width="701" height="163" rx="6" fill="#f6f8fa" stroke="#1a7f37"/>
+  <text class="note" x="140" y="234" text-anchor="end" fill="#1a7f37" font-weight="600">on disk</text>
+  <text class="caption muted" x="140" y="252" text-anchor="end">an excerpt of the file</text>
+  <text class="code" xml:space="preserve" x="174" y="234"><tspan class="m" fill="#1a7f37"># ~real: examples/payments-sketch/money.py  (lines 4-9 of 21)</tspan></text>
+  <text class="code" xml:space="preserve" x="174" y="254"><tspan class="f">@dataclass</tspan><tspan class="t">(frozen=</tspan><tspan class="n">True</tspan><tspan class="t">)</tspan></text>
+  <text class="code" xml:space="preserve" x="174" y="274"><tspan class="k">class</tspan><tspan class="t"> </tspan><tspan class="f">Money</tspan><tspan class="t">:</tspan></text>
+  <text class="code" xml:space="preserve" x="174" y="294"><tspan class="s">    """An amount in minor units (cents). Never a float."""</tspan></text>
+  <text class="code" xml:space="preserve" x="174" y="334"><tspan class="t">    amount: </tspan><tspan class="n">int</tspan></text>
+  <text class="code" xml:space="preserve" x="174" y="354"><tspan class="t">    currency: </tspan><tspan class="n">str</tspan></text>
+  </g>
+  <g class="step" style="animation-delay:2.75s">
+  <rect x="158.5" y="382.5" width="701" height="83" rx="6" fill="#f6f8fa" stroke="#9a6700"/>
+  <text class="note" x="140" y="408" text-anchor="end" fill="#9a6700" font-weight="600">really ran</text>
+  <text class="caption muted" x="140" y="426" text-anchor="end">output, word for word</text>
+  <text class="code" xml:space="preserve" x="174" y="408"><tspan class="m" fill="#9a6700"># ~ran: python3 -m pytest -q -p no:cacheprovider examples/payments-sketch</tspan></text>
+  <text class="code" xml:space="preserve" x="174" y="428"><tspan class="t">...                                                                       [100%]</tspan></text>
+  <text class="code" xml:space="preserve" x="174" y="448"><tspan class="t">3 passed in 0.22s</tspan></text>
+  </g>
+</svg>
