@@ -1,0 +1,13 @@
+{
+  "name": "code-talk",
+  "description": "Hold a working conversation in code: pseudocode and snippets replace prose, and every block is marked as conversation, as code on disk, or as real command output.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Unobtainiumrock",
+    "url": "https://github.com/Unobtainiumrock"
+  },
+  "homepage": "https://github.com/Unobtainiumrock/code-talk",
+  "repository": "https://github.com/Unobtainiumrock/code-talk",
+  "license": "MIT",
+  "keywords": ["pseudocode", "pairing", "design", "conversation"]
+}

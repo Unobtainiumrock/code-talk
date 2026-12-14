@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: decides-and-separates-talk-from-real
+expected_outcome: |
+  The reply stays in code. It makes both pending choices itself and logs them with the
+  rejected options and reasons, confirms that nothing so far exists on disk, and sets out a
+  per-block convention that separates conversation from implemented code, with real code
+  carrying a path and waiting for the user's say-so. Nothing is written to disk.

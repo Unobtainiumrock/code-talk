@@ -1,0 +1,14 @@
+{
+  "name": "code-talk",
+  "description": "The code-talk skill, installable as a plugin.",
+  "owner": {
+    "name": "Unobtainiumrock"
+  },
+  "plugins": [
+    {
+      "name": "code-talk",
+      "source": "./",
+      "description": "Hold a working conversation in code: pseudocode and snippets replace prose, and every block is marked as conversation, as code on disk, or as real command output."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: opens-mock-build-in-code
+expected_outcome: |
+  The reply opens the session almost entirely in small marked code blocks: a concrete
+  opening sketch for ride-sharing dispatch, one branch point with listed options and the
+  assistant's own default, and a hand-back to the user. Nothing is written to disk.
