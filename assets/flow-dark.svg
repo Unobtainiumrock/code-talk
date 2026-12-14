@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="162" viewBox="0 0 860 162" role="img" aria-labelledby="t">
+<title id="t">A session starts in ~talk. When you say real it moves to ~real, where files are written, then to ~ran, where the run is quoted, and then back to ~talk.</title>
+<defs>
+  <marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M1 1L9 5L1 9" fill="none" stroke="#8b949e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </marker>
+</defs>
+<style>
+  .name { font: 600 14px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+  .cap { font: 12.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
+  .muted { fill: #8b949e; }
+  .line { fill: none; stroke: #8b949e; stroke-width: 1.5; }
+</style>
+  <rect x="40.5" y="34.5" width="179" height="63" rx="8" fill="#161b22" stroke="#a371f7" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text class="name" x="130.0" y="62" text-anchor="middle" fill="#a371f7">~talk</text>
+  <text class="cap muted" x="130.0" y="81" text-anchor="middle">sketch, decide, log</text>
+  <rect x="340.5" y="34.5" width="179" height="63" rx="8" fill="#161b22" stroke="#3fb950" stroke-width="1.5"/>
+  <text class="name" x="430.0" y="62" text-anchor="middle" fill="#3fb950">~real</text>
+  <text class="cap muted" x="430.0" y="81" text-anchor="middle">write the files</text>
+  <rect x="640.5" y="34.5" width="179" height="63" rx="8" fill="#161b22" stroke="#d29922" stroke-width="1.5"/>
+  <text class="name" x="730.0" y="62" text-anchor="middle" fill="#d29922">~ran</text>
+  <text class="cap muted" x="730.0" y="81" text-anchor="middle">quote the run</text>
+  <path class="line" d="M228 66.0H330" marker-end="url(#tip)"/>
+  <text class="cap" x="280.0" y="57.0" text-anchor="middle" fill="#e6edf3">you say real</text>
+  <path class="line" d="M528 66.0H630" marker-end="url(#tip)"/>
+  <text class="cap" x="580.0" y="57.0" text-anchor="middle" fill="#e6edf3">run it</text>
+  <path class="line" d="M730 104V124a8 8 0 0 1 -8 8H138a8 8 0 0 1 -8 -8V106" marker-end="url(#tip)"/>
+  <text class="cap" x="430" y="151" text-anchor="middle" fill="#e6edf3">back to sketching</text>
+</svg>

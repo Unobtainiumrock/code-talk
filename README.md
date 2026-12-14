@@ -106,18 +106,10 @@ Then steer with one word:
 
 ## How a session moves
 
-```mermaid
-flowchart LR
-    talk["~talk<br>sketch, decide, log"]
-    real["~real<br>write the files"]
-    ran["~ran<br>quote the run"]
-    talk -- "you say real" --> real
-    real --> ran
-    ran -- "back to sketching" --> talk
-    style talk stroke:#8957e5,stroke-width:2px,stroke-dasharray:5 4
-    style real stroke:#2da44e,stroke-width:2px
-    style ran stroke:#bf8700,stroke-width:2px
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/flow-dark.svg">
+  <img src="assets/flow-light.svg" width="860" alt="A session starts in ~talk. When you say real it moves to ~real, where files are written, then to ~ran, where the run is quoted, and then back to ~talk.">
+</picture>
 
 A session starts in talk and stays there until you ask for something real. Claude settles where the files go before writing any, shows the code as it is on disk, and quotes the test run.
 
